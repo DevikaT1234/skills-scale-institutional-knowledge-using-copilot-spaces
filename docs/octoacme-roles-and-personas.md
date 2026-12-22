@@ -1,4 +1,4 @@
-# OctoAcme Personas
+git add docs/octoacme-roles-and-personas.md# OctoAcme Personas
 
 This document defines typical roles and responsibilities used in OctoAcme project docs and exercises.
 
