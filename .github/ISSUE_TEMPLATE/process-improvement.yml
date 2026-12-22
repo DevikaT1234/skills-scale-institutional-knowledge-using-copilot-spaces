@@ -1,0 +1,54 @@
+name: "Process Improvement"
+description: "Submit a proposal to improve an existing process or workflow."
+title: "[Process Improvement]: "
+labels: []
+assignees: []
+
+body:
+  - type: textarea
+    id: current_process
+    attributes:
+      label: "Current Process"
+      description: "Describe how the process currently works."
+      placeholder: "Explain the existing process."
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem_opportunity
+    attributes:
+      label: "Problem / Opportunity"
+      description: "Identify the problem, inefficiency, or improvement opportunity."
+      placeholder: "What needs to improve?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed_improvement
+    attributes:
+      label: "Proposed Improvement"
+      description: "Describe the proposed changes."
+      placeholder: "Explain your suggested improvement."
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected_benefits
+    attributes:
+      label: "Expected Benefits"
+      description: "Describe the expected benefits of this improvement."
+      placeholder: "List the anticipated benefits."
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance_criteria
+    attributes:
+      label: "Acceptance Criteria"
+      description: "List the conditions that must be met for the improvement to be considered complete."
+      placeholder: |
+        - Improvement is implemented.
+        - Results are reviewed.
+        - Process documentation is updated where necessary.
+    validations:
+      required: true
